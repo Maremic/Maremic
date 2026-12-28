@@ -1,3 +1,5 @@
+<img src="banner.png" alt="Michal Mareš – lead full-stack developer, Czechia. I build Gothelper, a desk for parallel Claude Code sessions." width="100%">
+
 ### Hi, I'm Michal 👋
 
 Lead full-stack developer from Liberec, Czechia. By day I run development of an online second-hand bookshop. The rest of the time I build tools for working with AI agents.
