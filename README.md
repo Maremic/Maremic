@@ -12,4 +12,14 @@ Lead full-stack developer from Liberec, Czechia. By day I run development of an 
 
 **[Webouk](https://webouk.cz)** – websites and web care for small businesses (Czech)
 
+### What I work with
+
+- **AI agents:** Claude Code (hooks, skills, subagents, background workers), MCP servers, checking agents' work
+- **Testing and browser automation:** Playwright, Chrome DevTools, PHPUnit
+- **Web:** PHP, Laravel, JavaScript, React, Node.js
+- **Data and search:** MySQL, Redis, Elasticsearch
+- **Desktop and tooling:** C# / WPF, Python, PowerShell, Docker, Git worktrees, WSL
+
+I have also contributed to [Appwalk](https://github.com/kubstack/appwalk), where AI personas walk a web app and working journeys become Playwright tests.
+
 Happy to talk about coordinating several agents, checking their work, and AI in a codebase with real customers.
