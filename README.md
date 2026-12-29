@@ -14,11 +14,17 @@ Lead full-stack developer from Liberec, Czechia. By day I run development of an 
 
 ### What I work with
 
-- **AI agents:** Claude Code (hooks, skills, subagents, background workers), MCP servers, checking agents' work
-- **Testing and browser automation:** Playwright, Chrome DevTools, PHPUnit
-- **Web:** PHP, Laravel, JavaScript, React, Node.js
-- **Data and search:** MySQL, Redis, Elasticsearch
-- **Desktop and tooling:** C# / WPF, Python, PowerShell, Docker, Git worktrees, WSL
+**On my own projects** (Gothelper, and Webouk with a partner)
+- **AI agents:** Claude Code hooks, skills and background workers, MCP servers, checking agents' work
+- **Desktop:** C# / WPF, Python, PowerShell, WSL
+- **Web and servers:** ASP.NET Core, PostgreSQL, JavaScript, Linux, Docker, Caddy
+- **Browser testing:** Playwright, Chrome DevTools
+
+**At the bookshop** (a live e-shop, with a small team)
+- **Backend:** PHP, Laravel, queues, MySQL, Redis, Elasticsearch
+- **Frontend:** Blade, JavaScript, React, Sass, Bootstrap, Vite
+- **Tests and AI:** PHPUnit, an AI assistant for the staff
+- **Servers:** I help with Docker and deployment
 
 I have also contributed to [Appwalk](https://github.com/kubstack/appwalk), where AI personas walk a web app and working journeys become Playwright tests.
 
